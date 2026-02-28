@@ -17,15 +17,6 @@ Pet-проект по генеративным моделям: обучение 
 - Matplotlib
 - Jupyter Notebook
 
-## Как запустить
-
-```bash
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
-jupyter notebook nn_mnist_gan.ipynb
-```
-
 ## Результаты
 
 Получена базовая GAN-модель, генерирующая узнаваемые изображения цифр.
@@ -39,8 +30,5 @@ jupyter notebook nn_mnist_gan.ipynb
 
 - Добавить FID/IS-метрики и сравнение с DCGAN.
 
-## Автор
-
-Арсений Козлов - [github.com/ArseniyKoz](https://github.com/ArseniyKoz)
 
 
