@@ -19,7 +19,7 @@ Pet-проект по генеративным моделям: обучение 
 
 ## Как запустить
 
-`ash
+```bash
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
@@ -42,4 +42,5 @@ jupyter notebook nn_mnist_gan.ipynb
 ## Автор
 
 Арсений Козлов - [github.com/ArseniyKoz](https://github.com/ArseniyKoz)
+
 
